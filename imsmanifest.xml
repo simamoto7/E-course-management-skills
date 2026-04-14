@@ -1,0 +1,178 @@
+<?xml version="1.0" ?>
+<manifest identifier="CQx3OBW16HRuqs22fN4H0ObbLVEDN9tcqXIM2--P" version="1"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                      http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>metadata.xml</adlcp:location> 
+  </metadata>
+  <organizations default="articulate_rise">
+      <organization identifier="articulate_rise">
+      <title>Основы управления для начинающих руководителей</title>
+      <item identifier="i1" identifierref="r1" isvisible="true">
+        <title>Основы управления для начинающих руководителей</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="r1" type="webcontent" adlcp:scormtype="sco" href="scormdriver/indexAPI.html">
+      <!-- SCORMDRIVER STUFF -->
+      <file href="scormdriver/indexAPI.html" />
+      <file href="scormdriver/preloadIntegrity.js" />
+      <file href="scormdriver/driverOptions.js" />
+      <file href="scormdriver/AICCComm.html" />
+      <file href="scormdriver/auto-scripts/AutoBookmark.js" />
+      <file href="scormdriver/auto-scripts/AutoCompleteSCO.js" />
+      <file href="scormdriver/auto-scripts/CourseExit.js" />
+      <file href="scormdriver/blank.html" />
+      <file href="scormdriver/goodbye.html" />
+      <file href="scormdriver/scormdriver.js" />
+      <file href="scormdriver/browsersniff.js" />
+
+      <!-- RUNTIME COMMON STUFF -->
+      <file href="scormcontent/index.html" />
+
+      
+        <file href="scormcontent/lib/lzwcompress.js"/>
+      
+
+      <!-- FRONTEND BUNDLE ASSETS -->
+      <file href="scormcontent/lib/rise/2f54a6a5.js" />
+<file href="scormcontent/lib/rise/220a9314.css" />
+<file href="scormcontent/lib/rise/2c82f994.js" />
+<file href="scormcontent/lib/rise/dcf50f7e.css" />
+<file href="scormcontent/lib/rise/fa5b0aec.js" />
+<file href="scormcontent/lib/rise/9aede266.ttf" />
+<file href="scormcontent/lib/rise/bff47411.woff" />
+<file href="scormcontent/lib/rise/1e02aeaf.js" />
+<file href="scormcontent/lib/rise/88b767b4.js" />
+<file href="scormcontent/lib/rise/0daed00a.js" />
+<file href="scormcontent/lib/rise/749e22d3.js" />
+<file href="scormcontent/lib/rise/3125981b.js" />
+<file href="scormcontent/lib/rise/042adde0.js" />
+<file href="scormcontent/lib/rise/5992f9fe.js" />
+<file href="scormcontent/lib/rise/48427b49.js" />
+<file href="scormcontent/lib/rise/3b6a3206.js" />
+<file href="scormcontent/lib/rise/64c13194.js" />
+<file href="scormcontent/lib/rise/4a460832.js" />
+<file href="scormcontent/lib/rise/54254e8f.js" />
+<file href="scormcontent/lib/rise/51ea32da.js" />
+<file href="scormcontent/lib/rise/f594da6f.js" />
+<file href="scormcontent/lib/rise/aae6ab0b.js" />
+<file href="scormcontent/lib/rise/8716f7be.js" />
+<file href="scormcontent/lib/rise/fa38f8bb.js" />
+<file href="scormcontent/lib/rise/f561fb59.js" />
+<file href="scormcontent/lib/rise/89cd9974.js" />
+<file href="scormcontent/lib/learn_dist/entry.js" />
+<file href="scormcontent/lib/learn_dist/20fb5bfb.js" />
+<file href="scormcontent/lib/learn_dist/bc396e2e.css" />
+<file href="scormcontent/lib/learn_dist/f91a7394.js" />
+<file href="scormcontent/lib/mondrian/entry.js" />
+<file href="scormcontent/lib/mondrian/8409eb74.js" />
+<file href="scormcontent/lib/mondrian/360a8061.js" />
+<file href="scormcontent/lib/mondrian/8d809c97.js" />
+<file href="scormcontent/lib/mondrian/09e37aee.js" />
+<file href="scormcontent/lib/mondrian/196251cf.js" />
+<file href="scormcontent/lib/sandbox/sandbox.html" />
+<file href="scormcontent/lib/sandbox/c77685df.js" />
+<file href="scormcontent/lib/sandbox/4adfab46.css" />
+
+
+      <!-- RUNTIME CONTENT STUFF -->
+      <file href="scormcontent/assets/tpsRQOZBEpl7O8iC/player-interface.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/analytics-frame.html" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/data/css/output.min.css" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/data/js/5W9NzhbJxel.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/data/js/5nFfJ3eIx8J.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/data/js/5sbzijfGetB.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/data/js/5w18ZsfOynG.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/data/js/5zUZYn1UXdI.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/data/js/69SrcN4Jr2l.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/data/js/6phl07Lwzki.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/data/js/data.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/data/js/frame.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/data/js/paths.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/lib/scripts/bootstrapper.min.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/lib/scripts/frame.desktop.min.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/lib/scripts/frame.mobile.min.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/lib/scripts/slides.min.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/lib/stylesheets/desktop.min.css" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/html5/lib/stylesheets/mobile.min.css" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/lms/scormdriver.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/meta.xml" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/5VmmVlEUDWH_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/5Yjpx9khhxn_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/5de122EdGQw_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/5imrnOp11Q5_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/5m0IEeusc1s_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/5ntfRDXR1Ae_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/5pBY4u1F0ra_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/5rOXWxroKBF_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/5rYMVzHZttf_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/5sGcwBsggZw_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/5uPaHbhpPBN_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/5wT2Bbd4K7C_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/60tXo6UxuPI_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/625GAPXNSf2_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/62Gr5A38YyW_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/64heVN6Obhy_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/66ElsiVoeSZ_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/6BsjV9WM9lR_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/6LuXY9sXx1Z_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/6MsvyKgM4Yw_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/6OiJfCmUMPI_C-40.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/6RCi013DeE4_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/6YYZdqDG31F_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/6atCxGoVYl6_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/6ecTpxsErxT_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/mobile/6hMdGdqHXjC_M_1236_1236.png" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story.html" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/5d4gS6hNSF4_44100_48_0.mp3" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/5dT91oaxPIc_44100_48_0.mp3" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/5p9lx2Pvo3U_44100_48_0.mp3" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/5vnVqTF63le_44100_48_0.mp3" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/6AwF6wlKgpn_44100_48_0.mp3" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/6CXcFMf6blr_44100_48_0.mp3" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/6CZH2JJRSlt_44100_48_0.mp3" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/6DBGb3wiek8_44100_48_0.mp3" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/6FwKUTVB3Ja_44100_48_0.mp3" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/6OAcCMlXEoh_44100_48_0.mp3" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/6V0pAUjS1IJ_44100_48_0.mp3" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/6dkT7DTgnHR_44100_48_0.mp3" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/6iydmVwthMB_44100_48_0.mp3" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/6lgWb4FvZbk_44100_48_0.mp3" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/thumbnail.jpg" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/triggers.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/story_content/user.js" />
+<file href="scormcontent/assets/tpsRQOZBEpl7O8iC/threeSixty.json" />
+<file href="scormcontent/lib/fonts/Lato2-Regular.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Light.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Italic.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Bold.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Black.woff" />
+<file href="scormcontent/lib/fonts/Merriweather-Black.woff" />
+<file href="scormcontent/lib/fonts/Merriweather-Italic.woff" />
+<file href="scormcontent/lib/fonts/Merriweather-Bold.woff" />
+<file href="scormcontent/lib/fonts/Merriweather-Regular.woff" />
+<file href="scormcontent/lib/fonts/Merriweather-Light.woff" />
+<file href="scormcontent/assets/small.png" />
+<file href="scormcontent/assets/GjlJSx7CU3a-ReNc.jpg" />
+<file href="scormcontent/assets/working-place-modern-offic.jpg" />
+<file href="scormcontent/assets/stock-image.jpg" />
+<file href="scormcontent/assets/66687a57244011f198954ad0d1.jpg" />
+<file href="scormcontent/assets/curvy-road-with-threes-on-.jpg" />
+<file href="scormcontent/assets/quote_background.jpg" />
+<file href="scormcontent/assets/Korolev_smiling_1.png" />
+<file href="scormcontent/assets/work-desk-from-above%2C-la.jpg" />
+<file href="scormcontent/assets/uBv0jz/mountains.jpg" />
+
+    </resource>
+  </resources>
+</manifest>
